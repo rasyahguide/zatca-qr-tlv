@@ -1,0 +1,11 @@
+{
+  "name": "zatca-qr-tlv",
+  "version": "1.0.0",
+  "description": "Encode and decode ZATCA (Saudi FATOORA e-invoicing) QR codes: TLV + Base64, tags 1-9. Zero dependencies.",
+  "main": "index.js",
+  "scripts": { "test": "node test.js" },
+  "keywords": ["zatca", "fatoora", "e-invoicing", "saudi", "qr", "tlv", "vat", "ksa"],
+  "author": "Rasyah (https://rasyah.com)",
+  "license": "MIT",
+  "homepage": "https://rasyah.com/zatca-qr-reader/"
+}
